@@ -1,0 +1,119 @@
+@import url("https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght,YOPQ@100..900,300&display=swap");
+
+:root {
+  --Blue-600: hsl(185, 75%, 39%);
+  --Navy-950: hsl(229, 23%, 23%);
+  --Gray-500: hsl(227, 10%, 46%);
+  --Gray-100: hsl(225, 10%, 92%);
+  --Weight-400: 400;
+  --Weight-700: 700;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100svh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem;
+  background-image: url(./images/bg-pattern-top.svg),
+    url(./images/bg-pattern-bottom.svg);
+  background-repeat: no-repeat, no-repeat;
+  background-position: right 52vw bottom 43vh, left 48vw top 54vh;
+  background-color: var(--Blue-600);
+}
+
+main {
+  background-color: var(--Gray-100);
+  width: 100%;
+  max-width: 25rem;
+  background-image: url(./images/bg-pattern-card.svg);
+  background-size: 100% 33.3%;
+  background-repeat: no-repeat;
+  border-radius: 0.625rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.profile-img {
+  border: 0.3rem solid var(--Gray-100);
+  border-radius: 50%;
+  margin-top: 6rem;
+  margin-bottom: 1rem;
+  width: 6rem;
+  height: 6rem;
+}
+
+.name {
+  font-family: "Kumbh Sans", sans-serif;
+  font-weight: var(--Weight-700);
+  font-size: 1.125rem;
+  color: var(--Navy-950);
+  text-align: center;
+}
+
+.age {
+  color: var(--Gray-500);
+  font-weight: var(--Weight-400);
+  margin-left: 0.5rem;
+}
+
+.address {
+  color: var(--Gray-500);
+  font-family: "Kumbh Sans", sans-serif;
+  font-weight: var(--Weight-400);
+  font-size: 1rem;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+hr {
+  width: 100%;
+  background-color: var(--Gray-500);
+  height: 0.0625rem;
+  border: none;
+  margin-bottom: 1rem;
+  opacity: 0.2;
+}
+
+.status {
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+  padding: 0 1rem 1.5rem;
+  gap: 1rem;
+}
+
+.con {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.number {
+  font-family: "Kumbh Sans", sans-serif;
+  color: var(--Navy-950);
+  font-weight: var(--Weight-700);
+  font-size: 1.2rem;
+}
+
+.type {
+  color: var(--Gray-500);
+  font-family: "Kumbh Sans", sans-serif;
+  font-size: 0.875rem;
+  letter-spacing: 0.1em;
+}
+
+@media (max-width: 675px) {
+  body {
+    background-position: right 42vw bottom 45vh, left 38vw top 40vh;
+  }
+}
